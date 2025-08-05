@@ -1,0 +1,2 @@
+cd C:\Users\2413660\eclipse-workspace1\EcommerceWebsite
+mvn test
